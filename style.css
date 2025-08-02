@@ -1,0 +1,142 @@
+/* src/assets/style.css */
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #051352;
+  color: #fff;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+.container {
+  padding: 2rem;
+}
+
+.movie-layout {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+}
+
+.poster img {
+  width: 280px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+}
+
+.details {
+  flex: 1;
+}
+
+.title {
+  font-size: 2rem;
+  margin-bottom: 0.3rem;
+}
+
+.title span {
+  color: #ccc;
+  font-size: 1.2rem;
+}
+
+.metadata {
+  color: #aaa;
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+}
+
+.plot {
+  margin: 1rem 0;
+  line-height: 1.5;
+}
+
+.rating {
+  background: #15344c;
+  display: inline-block;
+  padding: 0.4rem 1rem;
+  border-radius: 50px;
+  margin-bottom: 1rem;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.score-circle {
+  background-color: #21d07a;
+  color: black;
+  font-weight: bold;
+  border-radius: 50%;
+  padding: 0.6rem;
+  display: inline-block;
+}
+
+.buttons {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.buttons button {
+  background-color: #234567;
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+.tagline {
+  font-style: italic;
+  margin-top: 1rem;
+  color: #aaa;
+}
+.plot {
+  margin: 1rem 0;
+  line-height: 1.6;
+}
+
+.crew-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.buttons button:hover {
+  background-color: #666;
+}
+
+.crew {
+  margin-top: 1.5rem;
+}
+
+.crew-toggle {
+  cursor: pointer;
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.loading {
+  text-align: center;
+  font-size: 1.5rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .movie-layout {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .poster img {
+    width: 200px;
+  }
+
+  .details {
+    text-align: center;
+  }
+
+  .buttons button {
+    margin-bottom: 0.5rem;
+  }
+}
+
